@@ -22,5 +22,13 @@
     "format": "pnpm run --recursive --if-present format",
     "format:fix": "pnpm run --recursive --if-present format:fix",
     "version-for-release": "pnpm changeset version && pnpm -w install --lockfile-only"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@>=7.0.0 <7.1.1": "^7.1.1",
+      "flatted@<3.4.2": "^3.4.2",
+      "picomatch@<2.3.2": "^2.3.2",
+      "@humanfs/node@<0.16.8": "^0.16.8"
+    }
   }
 }
